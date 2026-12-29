@@ -1,13 +1,4 @@
-
-
 import 'package:flutter/material.dart';
-
-enum AdminRole {
-  owner,
-  contentManager,
-  technicalManager,
-  viewer,
-}
 
 class AdminPanel extends StatelessWidget {
   const AdminPanel({super.key});
@@ -32,35 +23,88 @@ class AdminPanel extends StatelessWidget {
                 leading: CircleAvatar(
                   child: Icon(Icons.admin_panel_settings),
                 ),
-                title: Text('پنل مدیریت'),
-                subtitle: Text('مدیریت کامل محتوای پاک سرویس'),
+                title: Text('پنل مدیریت پاک سرویس'),
+                subtitle: Text('مدیریت بخش‌های مختلف برنامه'),
               ),
             ),
             const SizedBox(height: 16),
-            _section('مدیریت دستگاه‌ها', Icons.devices),
-            _section('مدیریت برندها', Icons.category),
-            _section('مدیریت مدل‌ها', Icons.inventory_2),
-            _section('دفترچه‌های راهنما', Icons.picture_as_pdf),
-            _section('کدهای خطا', Icons.error_outline),
-            _section('آموزش‌ها', Icons.school),
-            _section('تصاویر و فایل‌ها', Icons.perm_media),
-            _section('مدیریت مدیران و دسترسی‌ها', Icons.people),
-            _section('تنظیمات برنامه', Icons.settings),
-            _section('پشتیبان‌گیری', Icons.backup),
+
+            _item(
+              context,
+              'مدیریت مدل‌ها و تصاویر',
+              Icons.devices,
+              () => _open(context, 'مدیریت محتوا'),
+            ),
+            _item(
+              context,
+              'مدیریت برندها',
+              Icons.category,
+              () => _message(context, 'بخش مدیریت برندها در حال آماده‌سازی است.'),
+            ),
+            _item(
+              context,
+              'دفترچه‌های راهنما',
+              Icons.picture_as_pdf,
+              () => _message(context, 'بخش مدیریت دفترچه‌ها در حال آماده‌سازی است.'),
+            ),
+            _item(
+              context,
+              'کدهای خطا',
+              Icons.error_outline,
+              () => _message(context, 'بخش مدیریت کدهای خطا در حال آماده‌سازی است.'),
+            ),
+            _item(
+              context,
+              'مدیریت آموزش‌ها',
+              Icons.school,
+              () => _open(context, 'مدیریت محتوا'),
+            ),
+            _item(
+              context,
+              'مدیریت مدیران و دسترسی‌ها',
+              Icons.people,
+              () => _message(context, 'مدیریت چندکاربره در مرحله بعد اضافه می‌شود.'),
+            ),
+            _item(
+              context,
+              'پشتیبان‌گیری',
+              Icons.backup,
+              () => _message(context, 'بخش پشتیبان‌گیری در حال آماده‌سازی است.'),
+            ),
           ],
         ),
       ),
     );
   }
 
-  Widget _section(String title, IconData icon) {
+  Widget _item(
+    BuildContext context,
+    String title,
+    IconData icon,
+    VoidCallback action,
+  ) {
     return Card(
       child: ListTile(
         leading: Icon(icon, color: primaryColor),
         title: Text(title),
         trailing: const Icon(Icons.arrow_back_ios, size: 16),
-        onTap: () {},
+        onTap: action,
       ),
+    );
+  }
+
+  void _open(BuildContext context, String title) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (_) => const AdminContentPage(),
+      ),
+    );
+  }
+
+  void _message(BuildContext context, String message) {
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text(message)),
     );
   }
 }
