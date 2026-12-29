@@ -1,0 +1,542 @@
+{
+  "schema_version": 2,
+  "notice": "مدل‌های این فهرست از صفحات رسمی/فروشگاهی قابل‌ردیابی شناسایی شده‌اند. وجود مدل به معنی در دسترس بودن PDF دفترچه نیست؛ برای مدل‌هایی که لینک PDF رسمی ندارند، درگاه پشتیبانی سازنده ارائه شده است.",
+  "manual_sources": [
+    {
+      "brand": "LG",
+      "title": "LG Iran product support",
+      "url": "https://www.lg.com/ir/support/product/",
+      "official": true
+    },
+    {
+      "brand": "LG",
+      "title": "LG manuals and documents",
+      "url": "https://www.lg.com/us/support/manuals-documents",
+      "official": true
+    },
+    {
+      "brand": "Samsung",
+      "title": "Samsung Iran user manuals",
+      "url": "https://www.samsung.com/iran/support/user-manuals-and-guide/",
+      "official": true
+    },
+    {
+      "brand": "Bosch",
+      "title": "Bosch Find Manuals",
+      "url": "https://www.bosch-home.com/ww/en/find-manuals",
+      "official": true
+    },
+    {
+      "brand": "Snowa",
+      "title": "Snowa official website and services",
+      "url": "https://snowa.ir/",
+      "official": true
+    },
+    {
+      "brand": "Daewoo",
+      "title": "Daewoo Iran official website",
+      "url": "https://daewoo.ir/",
+      "official": true
+    },
+    {
+      "brand": "Pakshoma",
+      "title": "Pakshoma manuals index (third party)",
+      "url": "https://kermantamir.ir/brands/pakshoma/",
+      "official": false
+    },
+    {
+      "brand": "Daewoo",
+      "title": "Daewoo manuals index (third party)",
+      "url": "https://kermantamir.ir/brands/daewoo/",
+      "official": false
+    }
+  ],
+  "dishwasher_manuals": [
+    {
+      "brand": "LG",
+      "model": "SDWB24 series",
+      "language": "English",
+      "type": "PDF quick/owner manual",
+      "url": "https://media.us.lg.com/m/4323c1869e1e6508/original/SDWB24S3_2023_Owners-Manual_Eng-Sp-Fr.pdf",
+      "source": "official_manufacturer",
+      "region": "North America",
+      "notes": "راهنمای خلاصه/مالک؛ برای دفترچه کامل مدل دقیق را در پشتیبانی LG جست‌وجو کنید."
+    },
+    {
+      "brand": "LG",
+      "model": "LDF8874ST / LDF8764ST / LDF7774ST / LDS5774ST",
+      "language": "English, Spanish, French",
+      "type": "PDF owner manual",
+      "url": "https://www.lg.com/us/support/products/documents/Owners%20Manual.pdf",
+      "source": "official_manufacturer",
+      "region": "North America",
+      "notes": "یک فایل مشترک برای مدل‌های فهرست‌شده؛ منطقه و مشخصات مدل را تطبیق دهید."
+    },
+    {
+      "brand": "LG",
+      "model": "LDPS6762S",
+      "language": "English, Spanish",
+      "type": "Model support page; manuals & software",
+      "url": "https://www.lg.com/us/support/product/lg-LDPS6762S.ASSESNA",
+      "source": "official_manufacturer",
+      "region": "North America",
+      "notes": "صفحه مدل شامل Online Manual و Owner's Manual است."
+    },
+    {
+      "brand": "LG",
+      "model": "LDF5545SS",
+      "language": "English, Spanish",
+      "type": "Model support page; manuals & software",
+      "url": "https://www.lg.com/us/support/product/lg-LDF5545SS.ASSESNA",
+      "source": "official_manufacturer",
+      "region": "North America",
+      "notes": "صفحه مدل شامل دفترچه مالک و راهنمای کاربر است."
+    },
+    {
+      "brand": "LG",
+      "model": "LDTH5554S",
+      "language": "English, Spanish",
+      "type": "Model support page; manuals & software",
+      "url": "https://www.lg.com/us/support/product/lg-LDTH5554S.ASSESNA?tab=1",
+      "source": "official_manufacturer",
+      "region": "North America",
+      "notes": "صفحه مدل شامل دفترچه مالک و نسخه اسپانیایی است."
+    },
+    {
+      "brand": "Samsung",
+      "model": "DW80B70* / DW80B60* series",
+      "language": "English",
+      "type": "Simple user manual PDF",
+      "url": "https://linqcdn.avbportal.com/documents/678bebb4-fa46-4ae5-b494-a675d94941b1.pdf",
+      "source": "third_party_manual",
+      "region": "International/market-specific",
+      "notes": "راهنمای ساده سری‌ها؛ سند به سایت سامسونگ ارجاع می‌دهد برای دفترچه کامل از شماره مدل استفاده کنید."
+    },
+    {
+      "brand": "Samsung",
+      "model": "All dishwasher models",
+      "language": "English; other languages depend on region",
+      "type": "Official model lookup",
+      "url": "https://www.samsung.com/us/support/downloads/",
+      "source": "official_manufacturer",
+      "region": "US; regional availability varies",
+      "notes": "شماره مدل را از لبه داخلی در یا برچسب دستگاه وارد کنید."
+    },
+    {
+      "brand": "Bosch",
+      "model": "All dishwasher models",
+      "language": "English; other languages depend on region",
+      "type": "Official E-Nr lookup",
+      "url": "https://www.bosch-home.com/us/owner-support/owner-manuals/",
+      "source": "official_manufacturer",
+      "region": "US; regional availability varies",
+      "notes": "برای دفترچه کامل، E-Nr روی لبه/داخل در دستگاه را وارد کنید."
+    },
+    {
+      "brand": "Bosch",
+      "model": "SHPM78Z55N/01 (نمونه)",
+      "language": "English",
+      "type": "Quick start PDF referring to full manual lookup",
+      "url": "https://media3.bsh-group.com/Documents/9001673641_A.pdf",
+      "source": "official_manufacturer",
+      "region": "North America",
+      "notes": "این PDF راهنمای شروع سریع است و برای دفترچه کامل به جست‌وجوی مدل در Bosch ارجاع می‌دهد."
+    },
+    {
+      "brand": "Snowa",
+      "model": "سری‌های ماشین ظرفشویی (مدل دقیق نامشخص)",
+      "language": "فارسی",
+      "type": "PDF manual; third-party hosted copy",
+      "url": "https://salehistore.com/wp-content/uploads/2024/06/snowawm.pdf",
+      "source": "third_party_copy",
+      "region": "Iran",
+      "notes": "نسخه میزبانی‌شده در سایت ثالث؛ پیش از انتشار، مدل/نسخه و اصالت سند با پشتیبانی اسنوا تطبیق داده شود."
+    },
+    {
+      "brand": "Snowa",
+      "model": "All dishwasher models",
+      "language": "فارسی (در صورت ارائه برای مدل)",
+      "type": "Official brand contact / model confirmation",
+      "url": "https://snowa.ir/",
+      "source": "official_brand_site",
+      "region": "Iran",
+      "notes": "برای PDF رسمی، شماره مدل کامل را از پشتیبانی برند درخواست کنید؛ آرشیو مستقیم PDF در این جست‌وجو تأیید نشد."
+    },
+    {
+      "brand": "Pakshoma",
+      "model": "All dishwasher models",
+      "language": "فارسی (در صورت ارائه برای مدل)",
+      "type": "Official brand contact / model confirmation",
+      "url": "https://pakshoma.com/",
+      "source": "official_brand_site",
+      "region": "Iran",
+      "notes": "آرشیو عمومی مستقیم PDF در این جست‌وجو تأیید نشد؛ شماره مدل را برای دریافت دفترچه از برند استعلام کنید."
+    },
+    {
+      "brand": "Daewoo",
+      "model": "DW1411 / DW1412S (شماره مدل گزارش‌شده؛ فایل PDF رسمی پیدا نشد)",
+      "language": "فارسی",
+      "type": "Model-specific manual request reference",
+      "url": "https://poshtibanservice.com/",
+      "source": "third_party_support_reference",
+      "region": "Iran",
+      "notes": "صفحه ثالث به درخواست/ارسال دفترچه این مدل‌ها اشاره می‌کند اما فایل قابل دانلود و رسمی در این بررسی تأیید نشد."
+    },
+    {
+      "brand": "Daewoo",
+      "model": "All dishwasher models",
+      "language": "English",
+      "type": "Manual library",
+      "url": "https://help.daewooelectricals.com/hc/en-gb/categories/360002948540-Instruction-Manuals",
+      "source": "brand_support_library",
+      "region": "UK",
+      "notes": "کتابخانه راهنماهای بازار بریتانیا؛ مدل‌های بازار ایران ممکن است متفاوت باشند."
+    }
+  ],
+  "content_policy": "منابع رسمی سازنده اولویت دارند. فایل‌های ثالث با برچسب third_party_copy نمایش داده شوند. هیچ دفترچه‌ای به مدل دیگر تعمیم داده نشود. برای اسناد غیر فارسی ترجمه ماشینی به عنوان ترجمه غیررسمی و جدا از اصل سند درج شود.",
+  "brands": [
+    {
+      "name": "پاکشوما",
+      "notes": "درگاه رسمی برند برای درخواست دفترچه فارسی مدل‌محور",
+      "search_url": "https://pakshoma.com/",
+      "url": "https://pakshoma.com/"
+    },
+    {
+      "name": "اسنوا",
+      "notes": "کاتالوگ و خدمات رسمی؛ برای PDF مدل‌محور از پشتیبانی استعلام کنید",
+      "search_url": "https://snowa.ir/shop/dish-washer/",
+      "url": "https://snowa.ir/"
+    },
+    {
+      "name": "LG",
+      "notes": "جست‌وجوی دفترچه بر اساس شماره مدل در پشتیبانی رسمی",
+      "search_url": "https://www.lg.com/ir/support/product/",
+      "url": "https://www.lg.com/ir/support/product/"
+    },
+    {
+      "name": "Samsung",
+      "notes": "جست‌وجوی دفترچه بر اساس شماره مدل",
+      "search_url": "https://www.samsung.com/iran/support/user-manuals-and-guide/",
+      "url": "https://www.samsung.com/iran/support/user-manuals-and-guide/"
+    },
+    {
+      "name": "Bosch",
+      "notes": "جست‌وجوی دفترچه با شماره E-Nr",
+      "search_url": "https://www.bosch-home.com/ww/en/find-manuals",
+      "url": "https://www.bosch-home.com/ww/en/find-manuals"
+    }
+  ],
+  "model_examples": [],
+  "dishwasher_models": [
+    {
+      "brand": "پاکشوما",
+      "model": "MDF-14302S",
+      "capacity": "14 نفره",
+      "color": "نقره‌ای",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/product/pakshoma-mdf-14302s-dishwasher-silver",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/product/pakshoma-mdf-14302s-dishwasher-silver",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "MDF-14302W",
+      "capacity": "14 نفره",
+      "color": "سفید",
+      "entry_kind": "model",
+      "model_url": "https://eleganc.ir/product/pakshoma-dishwasher-model-mdf-14302/",
+      "source_name": "Eleganc",
+      "source_url": "https://eleganc.ir/product/pakshoma-dishwasher-model-mdf-14302/",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "MDF-14201S",
+      "capacity": "14 نفره",
+      "color": "نقره‌ای",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/product/pakshoma-mdf-14201s-dishwasher",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/product/pakshoma-mdf-14201s-dishwasher",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "MDF-14201W",
+      "capacity": "14 نفره",
+      "color": "سفید",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/product/pakshoma-mdf-14201w-dishwasher",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/product/pakshoma-mdf-14201w-dishwasher",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "MDF-15302S",
+      "capacity": "15 نفره",
+      "color": "نقره‌ای",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/pakshoma-mdf-15302s-dishwasher",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/pakshoma-mdf-15302s-dishwasher",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "MDF-15302W",
+      "capacity": "15 نفره",
+      "color": "سفید",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/pakshoma-mdf-15302w-dishwasher",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/pakshoma-mdf-15302w-dishwasher",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "MDF-15303S",
+      "capacity": "15 نفره",
+      "color": "نقره‌ای",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/pakshoma-mdf-15303s-dishwasher",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/pakshoma-mdf-15303s-dishwasher",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "MDF-15303W",
+      "capacity": "15 نفره",
+      "color": "سفید",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/pakshoma-mdf-15303w-dishwasher",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/pakshoma-mdf-15303w-dishwasher",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "MDF-15305S",
+      "capacity": "15 نفره",
+      "color": "نقره‌ای",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/pakshoma-mdf-15305s-dishwasher",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/pakshoma-mdf-15305s-dishwasher",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "MDF-15305W",
+      "capacity": "15 نفره",
+      "color": "سفید",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/pakshoma-mdf-15305w-dishwasher",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/pakshoma-mdf-15305w-dishwasher",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "MDF-15308W",
+      "capacity": "15 نفره",
+      "color": "سفید",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/pakshoma-mdf-15308w-dishwasher",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/pakshoma-mdf-15308w-dishwasher",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "MDF-15310W",
+      "capacity": "15 نفره",
+      "color": "سفید",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/pakshoma-15-person-dishwasher-model-mdf-15310w",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/pakshoma-15-person-dishwasher-model-mdf-15310w",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "PDV-3513S",
+      "capacity": "15 نفره",
+      "color": "نقره‌ای",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/product/product-pakshoma-dishwasher-for-15-people-model-pdv-3513s",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/product/product-pakshoma-dishwasher-for-15-people-model-pdv-3513s",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "PDB-3512W",
+      "capacity": "15 نفره",
+      "color": "سفید",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/product/pakshoma-dishwasher-for-15-people-model-pdb-3512wUNt7PNM",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/product/pakshoma-dishwasher-for-15-people-model-pdb-3512wUNt7PNM",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "PDA-3511W",
+      "capacity": "15 نفره",
+      "color": "سفید",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/product/pakshoma-dishwasher-for-15-people-model-pda-3511w",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/product/pakshoma-dishwasher-for-15-people-model-pda-3511w",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "PDA-3511S",
+      "capacity": "15 نفره",
+      "color": "نقره‌ای",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/product-category/ordinary-dishwasher",
+      "source_name": "فهرست دسته‌بندی انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/product-category/ordinary-dishwasher",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "در صفحه دسته‌بندی فروشنده، مدل PDA-3511S فهرست شده؛ پیوند به فهرست دسته‌بندی است، نه صفحه اختصاصی مدل."
+    },
+    {
+      "brand": "پاکشوما",
+      "model": "J52 W",
+      "capacity": "15 نفره",
+      "color": "سفید",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/product-category/ordinary-dishwasher",
+      "source_name": "فهرست دسته‌بندی انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/product-category/ordinary-dishwasher",
+      "manual_url": "https://pakshoma.com/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی پاکشوما اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "در صفحه دسته‌بندی فروشنده، مدل J52 W فهرست شده؛ پیوند به فهرست دسته‌بندی است، نه صفحه اختصاصی مدل."
+    },
+    {
+      "brand": "اسنوا",
+      "model": "SWD-226S",
+      "capacity": "12 نفره",
+      "color": "نقره‌ای",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/snowa-swd-226-s-dishwasher",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/snowa-swd-226-s-dishwasher",
+      "manual_url": "https://snowa.ir/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی اسنوا اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "اسنوا",
+      "model": "SWD-226T",
+      "capacity": "12 نفره",
+      "color": "تیتانیوم",
+      "entry_kind": "model",
+      "model_url": "https://www.entekhabcenter.com/snowa-swd-226-t-dishwasher",
+      "source_name": "انتخاب سنتر",
+      "source_url": "https://www.entekhabcenter.com/snowa-swd-226-t-dishwasher",
+      "manual_url": "https://snowa.ir/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی اسنوا اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "صفحه مشخصات فروشگاهی؛ برای شناسایی مدل، نه تأیید دفترچه رسمی."
+    },
+    {
+      "brand": "اسنوا",
+      "model": "سری Avan",
+      "capacity": "13 نفره",
+      "color": "در فهرست رسمی چند رنگ/پیکربندی",
+      "entry_kind": "series",
+      "model_url": "https://snowa.ir/shop/dish-washer/",
+      "source_name": "کاتالوگ رسمی اسنوا",
+      "source_url": "https://snowa.ir/shop/dish-washer/",
+      "manual_url": "https://snowa.ir/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی اسنوا اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "این نام یک سری محصول است، نه شماره مدل دقیق؛ مدل قابل استفاده برای دفترچه باید از پلاک دستگاه خوانده شود."
+    },
+    {
+      "brand": "اسنوا",
+      "model": "سری Boum",
+      "capacity": "13 نفره",
+      "color": "در فهرست رسمی چند رنگ/پیکربندی",
+      "entry_kind": "series",
+      "model_url": "https://snowa.ir/shop/dish-washer/",
+      "source_name": "کاتالوگ رسمی اسنوا",
+      "source_url": "https://snowa.ir/shop/dish-washer/",
+      "manual_url": "https://snowa.ir/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی اسنوا اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "این نام یک سری محصول است، نه شماره مدل دقیق؛ مدل قابل استفاده برای دفترچه باید از پلاک دستگاه خوانده شود."
+    },
+    {
+      "brand": "اسنوا",
+      "model": "سری Hom",
+      "capacity": "14 نفره",
+      "color": "در فهرست رسمی چند رنگ/پیکربندی",
+      "entry_kind": "series",
+      "model_url": "https://snowa.ir/shop/dish-washer/",
+      "source_name": "کاتالوگ رسمی اسنوا",
+      "source_url": "https://snowa.ir/shop/dish-washer/",
+      "manual_url": "https://snowa.ir/",
+      "manual_status": "PDF رسمیِ اختصاصی این شماره مدل در این بررسی تأیید نشد؛ برای دریافت نسخه فارسی، شماره کامل روی پلاک دستگاه را به پشتیبانی اسنوا اعلام کنید.",
+      "region": "ایران",
+      "evidence_note": "این نام یک سری محصول است، نه شماره مدل دقیق؛ مدل قابل استفاده برای دفترچه باید از پلاک دستگاه خوانده شود."
+    }
+  ],
+  "model_catalog_version": "2.0",
+  "model_catalog_note": "۲۲ رکورد: ۱۹ مدل/واریانت شماره‌دار یا فهرست‌شده و ۳ سری محصول اسنوا؛ لینک‌های فروشگاهی فقط برای شناسایی نام و مشخصات‌اند، نه اثبات رسمی بودن دفترچه."
+}
