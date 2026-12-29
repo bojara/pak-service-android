@@ -209,6 +209,17 @@ class _BrandPageState extends State<BrandPage> {
         if ((e['imagePath'] ?? '').isNotEmpty && File(e['imagePath']!).existsSync()) ClipRRect(borderRadius: const BorderRadius.vertical(top: Radius.circular(12)), child: Image.file(File(e['imagePath']!), width: double.infinity, height: 170, fit: BoxFit.cover)),
         ListTile(title: Text(e['model'] ?? '', style: const TextStyle(fontWeight: FontWeight.bold)), subtitle: Text(e['description'] ?? '')),
       ]))),
+      _ActionTile(
+  icon: Icons.picture_as_pdf_outlined,
+  title: 'دفترچه‌های راهنما',
+  subtitle: 'جست‌وجو و مشاهده دفترچه‌های مرتبط با مدل',
+  onTap: () => Navigator.push(
+    context,
+    MaterialPageRoute(
+      builder: (_) => const ManualsLibraryPage(),
+    ),
+  ),
+),
       const SizedBox(height: 10),
       _ActionTile(icon: Icons.menu_book_outlined, title: 'راهنمای استفاده', subtitle: 'آموزش نصب، استفاده و نگهداری', onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const GuidePage()))),
       _ActionTile(icon: Icons.error_outline, title: 'کدهای خطا', subtitle: 'جست‌وجوی خطاهای مرتبط با برند و دستگاه', onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const ErrorSearchPage()))),
